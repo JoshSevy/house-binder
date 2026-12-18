@@ -38,3 +38,11 @@ the same product catalog and inventory capabilities.
 Scheduling owns maintenance timing and generated occurrences. External calendar,
 email, SMS, and push services are delivery adapters; they do not own maintenance
 plans or scheduling rules.
+
+## Domain model documents
+
+- [Property](property.md)
+- [Maintenance](maintenance.md)
+- [Scheduling](scheduling.md)
+- [Products](products/README.md)
+- Shared: [Documents](shared/documents.md), [Units of Measure](shared/units-of-measure.md), [Vendors](shared/vendors.md)

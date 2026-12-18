@@ -20,14 +20,16 @@ roadmap only after their scope and ownership are understood.
 
 | Priority | Capability | Status | Next Deliverable |
 |----------|------------|--------|------------------|
-| High | Product Catalog | Modeling | Validate product, variant, and package boundaries |
-| High | Event-Driven Inventory | Decision Needed | Review and accept ADR-0002 |
+| High | Product Catalog | Ready | Implement against catalog model when V1 starts |
+| High | Event-Driven Inventory | Ready | ADR-0002 accepted; refine edge cases during V1 |
 | High | Product Acquisition | Modeling | Define purchase aggregates and recognition workflow |
-| High | Scheduling | Proposed | Create bounded-context overview and context-map relationships |
-| High | Maintenance Execution | Proposed | Model plans, tasks, occurrences, and completion records |
+| High | Scheduling | Ready | Scheduling domain model drafted; deepen weather triggers |
+| High | Maintenance Execution | Ready | Maintenance domain model drafted; recipe ownership decision |
+| High | Property / Area / Zone | Ready | Property domain model drafted; field-complete zone names |
 | Medium | Commerce | Modeling | Define recommendation and retailer-offer boundaries |
-| Medium | Documents | Proposed | Define ownership of receipts, labels, manuals, SDS files, and photos |
-| Medium | Shared Units of Measure | Proposed | Define quantity, concentration, rate, area, and conversion rules |
+| Medium | Documents | Ready | Shared documents model drafted; storage tech deferred |
+| Medium | Shared Units of Measure | Ready | UoM model drafted; mass vs fluid oz disambiguation in V1 |
+| Medium | Vendors | Ready | Shared vendors model drafted |
 
 ## Product Domain
 
@@ -40,34 +42,36 @@ roadmap only after their scope and ownership are understood.
 - [ ] Define inventory confidence and reconciliation rules.
 - [ ] Define duplicate receipt and invoice detection.
 - [ ] Define product-recognition provider boundaries.
-- [ ] Define usage events emitted by recipes, applications, and maintenance
-      completion.
+- [x] Define usage events emitted by recipes, applications, and maintenance
+      completion (see ADR-0002 and Maintenance model).
 - [ ] Decide how returns, refunds, waste, expiration, and transfers affect cost
       and quantity projections.
 - [ ] Define household, property, and storage-location ownership.
 
 ## Scheduling and Notifications
 
-- [ ] Model maintenance plans separately from generated task occurrences.
-- [ ] Define recurrence, seasonal, weather, sensor, and manual triggers.
-- [ ] Define rescheduling and skip behavior without losing history.
-- [ ] Separate notification policy from delivery channels.
+- [x] Model maintenance plans separately from generated task occurrences.
+- [x] Define recurrence, seasonal, weather, sensor, and manual triggers (initial).
+- [x] Define rescheduling and skip behavior without losing history.
+- [x] Separate notification policy from delivery channels.
 - [ ] Model Google Calendar, Apple Calendar, email, SMS, and push integrations as
-      adapters rather than domain owners.
+      adapters rather than domain owners (adapter specs).
 - [ ] Define weather-based recommendations and user approval rules.
 - [ ] Define inventory checks and shopping-list generation for upcoming work.
 
 ## Cross-Cutting Architecture
 
-- [ ] Create a glossary for ubiquitous language shared across bounded contexts.
+- [x] Create a glossary for ubiquitous language shared across bounded contexts.
 - [ ] Define household and property tenancy boundaries.
-- [ ] Document offline-first synchronization and conflict-resolution principles.
+- [ ] Document offline-first synchronization and conflict-resolution principles
+      (see Content Platform for layering; sync ADR still needed).
 - [ ] Define source-document retention, privacy, and deletion rules.
 - [ ] Define an integration-provider pattern for weather, irrigation, calendar,
       product recognition, and retailer services.
 - [ ] Establish diagram review and Lucidchart export conventions.
-- [ ] Define how Markdown content maps to templates, workflows, and structured
-      records without making Markdown dependent on the application.
+- [x] Define how Markdown content maps to templates, workflows, and structured
+      records without making Markdown dependent on the application
+      (ADR-0003 + Data Templates).
 
 ## Deferred Implementation Questions
 

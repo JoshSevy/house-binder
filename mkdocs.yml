@@ -14,6 +14,7 @@ nav:
       - Lawn:
           - Annual Program: binder/lawn/annual-lawn-program.md
           - Fertilizer Recipe: binder/lawn/fertilizer-recipe.md
+          - Fertilizer Application Workflow: binder/lawn/playbooks/fertilizer-application.md
           - Seeding: binder/lawn/seeding.md
           - Weed Control: binder/lawn/weed-control.md
           - Insect Control: binder/lawn/insect-control.md
@@ -27,6 +28,7 @@ nav:
           - Catch Can Test: binder/irrigation/catch-can-test.md
       - Landscaping:
           - Shrubs: binder/landscaping/shrubs.md
+          - Chokecherry Removal: binder/landscaping/chokecherry-removal.md
           - Retaining Wall: binder/landscaping/retaining-wall.md
           - Drainage: binder/landscaping/drainage.md
       - House:
@@ -41,20 +43,33 @@ nav:
       - Principles: product/principles.md
       - Roadmap: product/roadmap.md
       - Foundation: product/propertyops-foundation.md
+      - Data Templates: product/data-templates.md
+      - User Stories: product/user-stories.md
+      - Fertilizer Application Forms: product/fertilizer-application-forms.md
+      - Domain Model Glossary: product/domain-model.md
       - Architecture:
           - Backlog: product/architecture/backlog.md
+          - Content Platform: product/architecture/content-platform.md
           - ADRs:
               - Markdown First: product/architecture/adr/adr-0001-markdown-first.md
               - Event-Driven Inventory: product/architecture/adr/adr-0002-event-driven-product-lifecycle.md
+              - Binder Records and Export: product/architecture/adr/adr-0003-binder-records-and-export.md
           - Domain Models:
               - Overview: product/architecture/domain-models/README.md
               - Context Map: product/architecture/domain-models/context-map.md
+              - Property: product/architecture/domain-models/property.md
+              - Maintenance: product/architecture/domain-models/maintenance.md
+              - Scheduling: product/architecture/domain-models/scheduling.md
               - Products:
                   - Overview: product/architecture/domain-models/products/README.md
                   - Product Catalog: product/architecture/domain-models/products/product-catalog.md
                   - Inventory: product/architecture/domain-models/products/inventory.md
                   - Purchasing: product/architecture/domain-models/products/purchasing.md
                   - Commerce: product/architecture/domain-models/products/commerce.md
+              - Shared:
+                  - Documents: product/architecture/domain-models/shared/documents.md
+                  - Units of Measure: product/architecture/domain-models/shared/units-of-measure.md
+                  - Vendors: product/architecture/domain-models/shared/vendors.md
   - Projects:
       - Backlog: projects/backlog.md
       - Completed Projects: projects/completed-projects.md

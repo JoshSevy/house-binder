@@ -1,12 +1,19 @@
 # 2026 Lawn Log
 
+Running history for the 2026 season. Exact calendar dates were not recorded for several spring tasks; prefer ISO dates going forward.
+
+Related: [Annual Lawn Program](../lawn/annual-lawn-program.md), [Seasonal Calendar](../../seasonal-calendar.md), [Problem Areas](../lawn/problem-areas.md).
+
+---
+
 ## Spring
 
 ### Aeration
 
-Date:
-
-- Spring 2026 (exact date not recorded)
+| Property | Value |
+|----------|-------|
+| Date | Spring 2026 (exact date unknown) |
+| Status | Completed |
 
 Notes:
 
@@ -17,9 +24,10 @@ Notes:
 
 ### Dethatching
 
-Date:
-
-- Spring 2026 (exact date not recorded)
+| Property | Value |
+|----------|-------|
+| Date | Spring 2026 (exact date unknown) |
+| Status | Completed |
 
 Notes:
 
@@ -30,9 +38,10 @@ Notes:
 
 ### Overseeding
 
-Date:
-
-- Spring 2026 (exact date not recorded)
+| Property | Value |
+|----------|-------|
+| Date | Spring 2026 (exact date unknown) |
+| Status | Completed |
 
 Notes:
 
@@ -44,14 +53,36 @@ Notes:
 
 ### Fertilizer Applications
 
-| Date   | Recipe       | Notes                 |
-|--------|--------------|-----------------------|
-| April 2026 (exact date not recorded) | Spring Blend | Initial application   |
+| Date | Recipe | Notes |
+|------|--------|-------|
+| April 2026 (exact date unknown) | Spring Blend | Initial application |
 
 ---
 
 ### Irrigation Changes
 
-| Date | Change            | Notes                         |
-|------|-------------------|-------------------------------|
+| Date | Change | Notes |
+|------|--------|-------|
 | June 2026 | Increased runtime | Changed from 6+6 to 10+10 after controller tuning |
+
+---
+
+## Summer
+
+| Date | Event | Notes |
+|------|-------|-------|
+| — | none recorded yet | Continue summer blend and water management per seasonal calendar |
+
+---
+
+## Fall / Winter
+
+Reserved for renovation follow-up, winterization, and annual review.
+
+---
+
+## Open Follow-ups
+
+- [ ] Name and photograph problem areas
+- [ ] Complete catch-can tests
+- [ ] Capture exact dates for future applications
