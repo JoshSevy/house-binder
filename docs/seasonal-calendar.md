@@ -12,23 +12,23 @@ Month-by-month operational reminders for this property. Detailed fertilizer timi
 
 ## February
 
-- Inventory fertilizer and seed ([Inventory](binder/house/inventory.md)); reorder Mesotrione if still low
+- Count fertilizer, seed, and other products due for use. Review [reorder thresholds](binder/house/inventory.md#reorder-rules) before buying.
 - Order seed and supplies via [Vendors](binder/house/vendors.md)
 - Schedule spring projects (catch-can testing, zone naming)
 
 ## March
 
-- Inspect sprinkler heads; start irrigation when grass is active
+- Inspect sprinkler heads. Check [provider rules](binder/lawn/watering.md#provider-rules) before activating irrigation.
 - Evaluate winter damage; plan aeration only if needed (fall is preferred renovation window)
 - Begin spring blend if grass is actively growing ([Fertilizer Recipe](binder/lawn/fertilizer-recipe.md) — Spring Blend)
 
 ## April
 
 - Spring blend every 3 weeks
-- Apply pre-emergent (Prodiamine) unless overseeding
+- For established turf, consider pre-emergent only where the product label and planned seeding dates allow. [Product labels and timing](binder/lawn/weed-control.md#product-labels-and-timing)
 - Spot repair only; prefer fall for major seeding
 - Catch-can testing and Rachio schedule verification ([Catch Can Test](binder/irrigation/catch-can-test.md), [Zone Map](binder/irrigation/zone-map.md))
-- Activate / tune irrigation for spring weather
+- Activate or tune irrigation only when permitted by the provider.
 
 ## May
 
@@ -56,23 +56,22 @@ Month-by-month operational reminders for this property. Detailed fertilizer timi
 
 - Continue summer blend; prepare for fall renovation
 - Identify thin areas; purchase seed if inventory is low
-- Plan fall herbicide applications ([Weed Control](binder/lawn/weed-control.md))
+- Choose whether to seed or treat each area and check establishment watering. [Renovation timing decision](binder/lawn/playbooks/lawn-renovation.md#choose-whether-to-seed-or-treat)
 - Advance shed drainage / wall planning if targeting fall labor ([Drainage](binder/landscaping/drainage.md))
 
 ## September
 
-- Primary renovation window: core aerate, overseed, topdress ([Lawn Renovation Playbook](binder/lawn/playbooks/lawn-renovation.md))
+- Overseed eligible areas within the local window only after all label waits have elapsed and establishment watering is allowed. [Renovation timing decision](binder/lawn/playbooks/lawn-renovation.md#choose-whether-to-seed-or-treat)
 - Resume spring blend if temperatures cool
-- First broadcast broadleaf treatment as playbook timing allows
+- Treat weeds in eligible established turf only as needed. Recheck the seed window before any repeat treatment.
 - Adjust irrigation for cooler weather and seedling moisture
 - Survey and begin the active-growth treatment phase for [Chokecherry Removal](binder/landscaping/chokecherry-removal.md)
 
 ## October
 
-- Continue early-month overseeding if needed; final fertilizer applications
-- Second broadleaf treatment if needed
-- Reduce irrigation; prepare winterization
-- Revisit Mesotrione / establishment steps from playbook
+- Defer unseeded areas if the establishment window has closed. [Renovation timing decision](binder/lawn/playbooks/lawn-renovation.md#choose-whether-to-seed-or-treat)
+- Reassess established turf before any repeat broadleaf treatment. Follow the exact label and protect recent seedings.
+- Review fall fertility and prepare irrigation winterization.
 - Complete chokecherry treatment only while foliage remains healthy and green; otherwise defer treatment until spring
 
 ## November

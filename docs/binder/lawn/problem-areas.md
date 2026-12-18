@@ -91,6 +91,6 @@ unknown
 
 1. Give it a stable `Id` (`lawn-problem-…`)
 2. Record location with a photo reference
-3. Link the irrigation zone if known
+3. Link each verified zone ID to its section in [Catch Can Testing](../irrigation/catch-can-test.md). Record which part of the spot it serves and keep the zone unknown until verified.
 4. Log actions with dates
 5. Close or demote when symptoms resolve for a full season

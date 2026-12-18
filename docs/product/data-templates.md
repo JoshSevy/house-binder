@@ -168,10 +168,12 @@ Binder examples: [Fertilizer Recipe](../binder/lawn/fertilizer-recipe.md), [Shru
 ## Zone
 
 ```markdown
-| Zone | Id | Area | Head Type | Exposure | Catch-Can Done | Notes |
-|------|----|------|-----------|----------|----------------|-------|
-| n | zone-nn | | Spray / Rotor / Drip | | No | |
+| Station | ID | Rachio name | Area served | Head type | Exposure | Walk date | Latest test |
+|---------|----|-------------|-------------|-----------|----------|-----------|-------------|
+| n | `zone-nn` | Unknown | Unknown | Unknown | Unknown | — | Untested |
 ```
+
+Keep the zone ID when the controller nickname changes. Link the latest valid test from the zone map and keep dated measurements in [Catch Can Testing](../binder/irrigation/catch-can-test.md).
 
 Binder example: [Zone Map](../binder/irrigation/zone-map.md).
 
@@ -204,7 +206,7 @@ Or tabular:
 |------|------------------|-------|-------|
 ```
 
-Binder example: [2026 Lawn Log](../binder/logs/2026-lawn-log.md).
+Binder example: [2026 Lawn Log](../binder/logs/2026-lawn-log.md). Use its [fertilizer application template](../binder/logs/2026-lawn-log.md#copyable-application-entry) for actual quantities and confirmed stock movements.
 
 ---
 

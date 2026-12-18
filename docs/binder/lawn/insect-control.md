@@ -73,6 +73,8 @@ Notes:
 
 # Treatment Options
 
+Record equipment and nozzle details on the [dedicated insecticide sprayer](../house/equipment.md#dedicated-insecticide-sprayer) record when using it.
+
 ## Preventative
 
 - Chlorantraniliprole products

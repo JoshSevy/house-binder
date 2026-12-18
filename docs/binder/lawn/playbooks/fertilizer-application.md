@@ -48,7 +48,7 @@ In this example, the amount of fish fertilizer measured was lower than planned, 
 | Liquid aeration | product-liquid-aeration | 3 | 3 | US fl oz |
 | Molasses | Uncataloged | 1 | 1 | US tbsp |
 
-For a live run, copy the completed record into the applicable [lawn log](../../logs/2026-lawn-log.md), then mark the occurrence complete. Record unknown measurements as unknown.
+For a live run, use the [copyable application entry](../../logs/2026-lawn-log.md#copyable-application-entry) in the applicable year's log, then mark the occurrence complete. Record unknown measurements as unknown.
 
 ## 3. Post inventory usage
 

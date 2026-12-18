@@ -63,8 +63,8 @@ This document tracks equipment used to maintain the property. Each record includ
 
 ### Notes
 
-- Use fixed / manual schedules during seed establishment; avoid full weather automation until turf is established.
-- Cycle-and-soak currently tuned to 10+10 during establishment (see Rachio Notes).
+- Verify the provider’s rules before enabling any schedule for seed establishment.
+- See the [controller snapshot](../irrigation/rachio-notes.md#current-controller-snapshot) for verified settings.
 - Firmware version: capture from app at next inspection.
 
 ---
@@ -91,10 +91,8 @@ This document tracks equipment used to maintain the property. Each record includ
 
 ### Approved Uses
 
-- Liquid fertilizer
-- Herbicides
-- Fungicides
-- Insecticides
+- Routine use is liquid lawn fertilizer. Any turf pesticide use depends on its label, the equipment manual, and compatibility with the next application.
+- Keep brush and nonselective herbicides out of the backpack. Use the [spot weed sprayer](#dedicated-spot-weed-sprayer) for its assigned products and the [insecticide sprayer](#dedicated-insecticide-sprayer) for dedicated spot pest work.
 
 ### Consumables
 
@@ -128,6 +126,92 @@ Unknown purchase details remain unknown until receipt or packaging is checked.
 
 ---
 
+## Lawn Mower
+
+| Property | Value |
+|----------|-------|
+| Id | equip-lawn-mower |
+| Category | Lawn Care |
+| Manufacturer | Toro (reported) |
+| Model | Recycler 22-inch self-propelled gas mower (reported). Exact model number pending. |
+| Use | Routine mowing and first mowing after establishment |
+| In-service status | Confirm |
+| Manual | Unknown. Match the exact model number before recording service intervals. |
+| Maintenance to document | Blade, oil, air filter, spark plug, and end-of-season service, as applicable to the exact model |
+| Last service | Unknown |
+| Next service or interval | Unknown |
+
+Related: [First Mowing in the Renovation Playbook](../lawn/playbooks/lawn-renovation.md#phase-4-first-mowing).
+
+## Lawn Spreader
+
+| Property | Value |
+|----------|-------|
+| Id | equip-lawn-spreader |
+| Category | Lawn Care |
+| Manufacturer | Rain Bird (reported). Verify the equipment label. |
+| Model and type | Unknown. Confirm broadcast or drop spreader. |
+| Use | Seed and granular product applications |
+| In-service status | Confirm |
+| Manual | Unknown. Add the manual for the confirmed model. |
+| Maintenance to document | Cleaning, gate movement, and wheel or drive inspection, as applicable |
+| Last service | Unknown |
+| Next service or interval | Unknown |
+
+Record each verified setting with the exact product, target rate and units, and calibration date. Keep separate entries for different seed or granular products.
+
+| Product | Target rate and units | Verified setting | Calibration date |
+|---------|-----------------------|------------------|------------------|
+| Unknown | Unknown | Unknown | Unknown |
+
+Related: [Lawn Renovation Playbook](../lawn/playbooks/lawn-renovation.md#materials).
+
+## Dedicated Spot Weed Sprayer
+
+| Property | Value |
+|----------|-------|
+| Id | equip-spot-weed-sprayer |
+| Category | Lawn Care |
+| Manufacturer / model | Unknown |
+| Capacity | 1 US gal (reported) |
+| Use | Spot herbicide work. Record the product types actually assigned to this sprayer. |
+| In-service status | Confirm |
+| Manual / parts reference | Unknown |
+| Nozzle and calibration | Unknown |
+| Maintenance to document | Label-specific cleanup, nozzle check, hose and seal inspection |
+| Last service | Unknown |
+| Next service or interval | Unknown |
+
+Related: [Weed Control](../lawn/weed-control.md#established-lawn).
+
+## Dedicated Insecticide Sprayer
+
+| Property | Value |
+|----------|-------|
+| Id | equip-insecticide-sprayer |
+| Category | Lawn Care |
+| Manufacturer / model | Unknown |
+| Capacity | Unknown |
+| Use | Insecticide applications at permitted sites |
+| In-service status | Confirm |
+| Manual / parts reference | Unknown |
+| Nozzle and calibration | Unknown |
+| Maintenance to document | Label-specific cleanup, nozzle check, hose and seal inspection |
+| Last service | Unknown |
+| Next service or interval | Unknown |
+
+Related: [Insect Control](../lawn/insect-control.md#treatment-options).
+
+## Lawn Equipment Service Log
+
+Add a row after inspection, repair, calibration, or seasonal service. Use the equipment ID to connect the work to its record. Keep serial numbers and receipts in private records.
+
+| Date | Equipment ID | Work performed | Parts, settings, or observations | Next due |
+|------|--------------|----------------|----------------------------------|----------|
+| | | | | |
+
+---
+
 # Shared Equipment (Not Yet Cataloged)
 
 Add a full equipment record when ownership details are confirmed. Known needs from playbooks and projects:
@@ -135,7 +219,6 @@ Add a full equipment record when ownership details are confirmed. Known needs fr
 | Equipment | Status | Notes |
 |-----------|--------|-------|
 | Core aerator | Used / access method unknown | Used spring 2026 renovation |
-| Broadcast spreader | unknown | Needed for seed and granular products |
 | Lawn roller | Optional | Renovation playbook |
 | Hose and nozzles | Assumed on hand | Establishment watering |
 
