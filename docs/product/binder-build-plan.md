@@ -15,7 +15,7 @@ Link related entries when a property project needs a binder change or a product 
 
 | Order | Work | Done when |
 |-------|------|-----------|
-| 1 | Audit the binder navigation | Every V0 nav page has usable content, or has an issue with a clear next step. |
+| 1 | [Audit the binder navigation](binder-navigation-audit.md) | Every V0 nav page has usable content, or has an issue with a clear next step. |
 | 2 | Review the Summer Blend workflow | Walk through scheduling, usage, stock review, and JSON export in the [prototype](fertilizer-application-forms.md). Capture gaps as individual issues. |
 | 3 | Document one more recurring task | Choose a real home task, give its durable records stable IDs, and link its playbook from the seasonal calendar. |
 | 4 | Review V0 readiness | Run the strict site build and compare the result with the roadmap exit criteria. |
