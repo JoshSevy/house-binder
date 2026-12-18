@@ -1,0 +1,22 @@
+name: Binder update
+description: Add or improve a binder page, playbook, or property record.
+body:
+  - type: input
+    id: page
+    attributes:
+      label: Page or section
+      placeholder: Lawn / Fertilizer Application Workflow
+    validations:
+      required: true
+  - type: textarea
+    id: need
+    attributes:
+      label: What should the binder help you do?
+      description: Describe the gap and include relevant source notes or existing pages.
+    validations:
+      required: true
+  - type: textarea
+    id: done
+    attributes:
+      label: What would make this complete?
+      placeholder: A reader can follow the steps and find the linked record.

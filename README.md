@@ -55,3 +55,7 @@ npm run lint
 3. Applications: web, native iOS/Android, and other clients as adapters over the same domain — **after V0 exit criteria**; frameworks intentionally undecided.
 
 See [docs/product/roadmap.md](docs/product/roadmap.md) and [docs/product/architecture/content-platform.md](docs/product/architecture/content-platform.md).
+
+## Contributing
+
+See the [Binder Build Plan](docs/product/binder-build-plan.md) for current priorities and the [contribution guide](CONTRIBUTING.md) for issue templates, pull requests, and local checks.
