@@ -1,30 +1,22 @@
 # Watering Guide
 
-## Current Water Restrictions
+## Provider rules
 
-Denver Water recommendation:
+Checked December 17, 2026 (Mountain Time). Denver Water prohibits lawn watering, including hand-watering grass, and routine spray irrigation from October 1, 2026 until further Board action. Written exceptions may apply. Check the provider's current rules before enabling lawn schedules or watering new seed. [Denver Water drought updates](https://www.denverwater.org/drought) · [Amended drought resolution](https://www.denverwater.org/drought/board-resolution-002a-2026)
 
-- Water 2 days per week
-- 3 cycles of 7 minutes each
+## Cycle-and-soak guidance
 
-Current Schedule:
+When lawn watering is permitted, use the provider's chart as a starting point and adjust for sprinkler type, coverage, and runoff. The summer 2026 Denver Water chart suggested three 7-minute cycles per watering day for Kentucky bluegrass with fixed spray heads in June through August. That was a seasonal runtime example. [Denver Water lawn-watering chart](https://www.denverwater.org/residential/rebates-and-conservation-tips/watering-your-lawn) · [Catch Can Testing](../irrigation/catch-can-test.md)
 
-- 3:00 AM
-- 5:00 AM
+## Property controller schedule
 
-Typical Runtime:
-
-- 10 minutes
-- Soak period
-- 10 minutes
+See the [current controller snapshot in Rachio Notes](../irrigation/rachio-notes.md#current-controller-snapshot). That record tracks what is configured and when it was verified.
 
 ---
 
 ## Established Lawn
 
-Target:
-
-- Approximately 1 inch of water per week
+When irrigation is allowed, adjust watering to observed turf stress, rainfall, and measured sprinkler output.
 
 Monitor:
 
@@ -37,9 +29,7 @@ Monitor:
 
 ## New Seed
 
-Goal:
-
-- Keep surface consistently moist
+When establishment watering is permitted, keep the seedbed surface consistently moist. Confirm that any required written exception is in place before scheduling irrigation.
 
 Avoid:
 

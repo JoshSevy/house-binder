@@ -58,6 +58,17 @@ Open property improvements. Link each item to binder pages that hold design deta
 
 ## Medium Priority
 
+### Under-deck drainage and deck rebuild
+
+| Property | Value |
+|----------|-------|
+| Id | project-under-deck-drainage |
+| Status | Proposed |
+| Binder | [Under-deck drainage](../binder/landscaping/drainage.md#under-deck-drainage) |
+| Goal | Evaluate a gravity route from below the deck to a suitable front-lawn outlet |
+| Next Step | Survey the route, identify what the existing sumps serve, and overlay the two proposed deck footings |
+| Blockers | Gravity fall, outlet approval, sump condition, and footing clearance unverified |
+
 ### Retaining wall replacement
 
 | Property | Value |

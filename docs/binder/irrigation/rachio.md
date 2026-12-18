@@ -18,8 +18,8 @@ Detailed settings and observations: [Rachio Notes](rachio-notes.md). Ownership r
 - Verify all zone assignments
 - Configure spray heads correctly
 - Enter soil and sun exposure information
-- Use fixed schedules during seed establishment
-- Keep cycle-and-soak at 10+10 while turf is establishing
+- Check [provider rules](../lawn/watering.md#provider-rules) before enabling irrigation.
+- Verify the active programs in the app and update the [controller snapshot](rachio-notes.md#current-controller-snapshot).
 
 ---
 
@@ -34,6 +34,4 @@ Detailed settings and observations: [Rachio Notes](rachio-notes.md). Ownership r
 
 ## Notes
 
-Avoid enabling fully automated scheduling during active seed germination.
-
-Use manual schedules until seedlings are established.
+Where establishment watering is authorized, use a schedule that follows the provider's restrictions and any permit conditions.

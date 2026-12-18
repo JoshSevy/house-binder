@@ -110,4 +110,3 @@ Success means no live canopy, no stump resprouting, and no recurring root sucker
 - [Product Log](../house/product-log.md)
 - [Inventory](../house/inventory.md)
 - [Seasonal Calendar](../../seasonal-calendar.md)
-

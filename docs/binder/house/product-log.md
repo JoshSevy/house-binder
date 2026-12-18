@@ -220,7 +220,7 @@ Catalog of products used on this property. Quantities live in [Inventory](invent
 | Package Size | 8 oz |
 | Purchase Date | 2025-04-10 |
 | Purchase Price | $26.98 |
-| Status | In Stock (inventory low) |
+| Stock status | [Check Inventory](inventory.md#inventory-status) |
 
 ### Purpose
 
