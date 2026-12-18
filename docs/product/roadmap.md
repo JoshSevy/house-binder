@@ -1,53 +1,47 @@
-V0
+# Product Roadmap
 
-Markdown Binder
+## V0 — Markdown Binder (current)
 
-✓ Done
+- Operational Property Binder content (lawn, irrigation, landscaping, house, logs, projects)
+- Data templates and stable record Ids ([Data Templates](data-templates.md), [ADR-0003](architecture/adr/adr-0003-binder-records-and-export.md))
+- Domain models for Products, Property, Maintenance, Scheduling, and shared concepts
+- Content platform layering documented ([Content Platform](architecture/content-platform.md))
+- Published MkDocs site
 
---------------------
-
-V1
-
-CRUD
-
-Properties
-
-Recipes
-
-Tasks
-
-Logs
-
-Photos
+**Exit criteria:** Seasonal maintenance can run from the site; no empty Property Binder nav pages; templates + domain language ready for V1.
 
 --------------------
 
-V2
+## V1 — CRUD application
 
-Notifications
+Depends on V0 record layer + domain models.
 
-Scheduling
-
-Calendar
-
---------------------
-
-V3
-
-Weather
-
-Rachio
-
-AI
+- Properties, areas, zones
+- Recipes and products
+- Tasks / occurrences and logs
+- Photos and document links
+- Import/export with Markdown and structured formats
 
 --------------------
 
-V4
+## V2 — Notifications and scheduling
 
-Marketplace
+- Notification policy and delivery adapters
+- Seasonal / calendar-driven occurrences
+- Reschedule and skip with history
 
-Affiliate
+--------------------
 
-API
+## V3 — Integrations and assistance
 
-Multiple Users
+- Weather
+- Irrigation providers (e.g. Rachio) as adapters
+- AI assistance grounded in binder/domain data
+
+--------------------
+
+## V4 — Platform ecosystem
+
+- Marketplace / affiliate (trust-preserving)
+- Public API
+- Multiple users / households

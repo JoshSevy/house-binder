@@ -29,6 +29,12 @@ Use this section for shrubs, retaining walls, drainage, and other exterior proje
 
 Use this section as the running history of what happened, when it happened, and what changed afterward.
 
+## Deliberately Deferred
+
+House mechanical systems (HVAC, plumbing, electrical, roof, etc.) are not binder pages yet. Add them only when real equipment records, service history, or manuals exist for this property—do not create empty stubs.
+
+Educational book chapters under `docs/book/` are a separate product and do not block binder completeness.
+
 ## Product Direction
 
-The website is the first version of the binder. Keeping the content structured here will make it easier to reuse the same sections, records, and workflows later in native iOS and Android apps.
+The website is the first version of the binder. Keeping the content structured here will make it easier to reuse the same sections, records, and workflows later in web, native, and desktop apps. See [PropertyOps Foundation](product/propertyops-foundation.md).

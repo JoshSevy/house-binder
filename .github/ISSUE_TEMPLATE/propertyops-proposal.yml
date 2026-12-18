@@ -1,0 +1,26 @@
+name: PropertyOps proposal
+description: Propose a workflow, prototype, or product design change.
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: User problem
+      description: Describe the task and where the current experience breaks down.
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Smallest useful change
+      description: Link a binder example, prototype, or related model if one exists.
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: How should we verify it?
+      placeholder: Walk through the usual flow and the most important correction or retry.
+  - type: textarea
+    id: decisions
+    attributes:
+      label: Open questions or dependencies

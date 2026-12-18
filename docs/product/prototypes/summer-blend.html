@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Summer Blend Prototype · PropertyOps</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body { margin: 0; padding: 12px; }
+  </style>
+</head>
+<body>
+<div class="viz-dotted-background">
+<section id="summer-flow">
+<header><span>PropertyOps</span><span class="demo">Sample data</span></header>
+<main>
+<h2>Summer Blend</h2>
+<p class="muted" data-progress aria-live="polite"></p>
+<div data-screen></div>
+</main>
+</section>
+</div>
+<style>
+#summer-flow {color-scheme:light dark; --paper:light-dark(#fbfaf5,#202821); --ink:light-dark(#202e25,#edf2e8); --muted-ink:light-dark(#506257,#b4c6b6); --line:light-dark(#d1dbcd,#526254); --green:light-dark(#254c36,#b9dfaa); --on-green:light-dark(#fff,#193221); --soft:light-dark(#ecf2e7,#2d3a2f); --error:light-dark(#9d271b,#ffada0); color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:17px;max-width:650px;margin:12px auto;font:15px/1.45 system-ui,sans-serif;overflow:hidden}
+#summer-flow header {display:flex;justify-content:space-between;gap:12px;padding:12px clamp(14px,4vw,28px);border-bottom:1px solid var(--line);font-weight:650}
+#summer-flow .demo,#summer-flow .muted {color:var(--muted-ink);font-size:.86em}
+#summer-flow main {padding:clamp(13px,4vw,28px)}
+#summer-flow h2 {font:600 clamp(26px,5vw,39px)/1.1 Georgia,serif;margin:0 0 6px}
+#summer-flow p {margin:0 0 12px}
+#summer-flow form {display:grid;gap:11px}
+#summer-flow .fields {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:10px}
+#summer-flow label {display:grid;gap:4px;font-weight:550}
+#summer-flow input,#summer-flow select,#summer-flow textarea,#summer-flow button {box-sizing:border-box;color:inherit;background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:8px;font:inherit;min-width:0;max-width:100%}
+#summer-flow input,#summer-flow select,#summer-flow textarea {width:100%}
+#summer-flow button {font-weight:650;min-height:40px}
+#summer-flow button.primary {background:var(--green);color:var(--on-green);border-color:var(--green)}
+#summer-flow button:disabled {opacity:.55}
+#summer-flow .actions {display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+#summer-flow .note {background:var(--soft);padding:9px 12px;border-radius:8px;margin:0}
+#summer-flow table {width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:.89em}
+#summer-flow th,#summer-flow td {text-align:left;padding:6px 3px;border-bottom:1px solid var(--line)}
+#summer-flow td input {padding:6px;width:100%}
+#summer-flow .amount {width:26%}
+#summer-flow [role=alert] {color:var(--error);margin:0}
+#summer-flow textarea {min-height:135px;font-family:monospace;margin:8px 0}
+#summer-flow [hidden] {display:none!important}
+</style>
+<script>
+(() => {
+const root = document.getElementById("summer-flow");
+const screen = root.querySelector("[data-screen]");
+const progress = root.querySelector("[data-progress]");
+const recipe = "recipe-lawn-summer-blend";
+const occurrence = "example-occ-lawn-summer-01";
+const application = "example-log-entry-lawn-summer-01";
+const ingredients = [
+ ["Fish fertilizer",6,5,128,"inv-fish-fertilizer","product-neptunes-fish-2-4-1"],
+ ["Seaweed",5,5,128,"inv-seaweed","product-neptunes-seaweed-0-0-1"],
+ ["Humic acid",4,4,128,"inv-humic","product-humic-acid-12"],
+ ["Liquid iron",2,0,128,"inv-liquid-iron","product-liquid-iron"],
+ ["Yucca extract",2,2,128,"inv-yucca","product-yucca-extract"],
+ ["Liquid aeration",3,3,32,"inv-liquid-aeration","product-liquid-aeration"],
+ ["Molasses",1,1,null,null,null]
+];
+const initial = () => ({
+ step:1, schedule:{area:"Front Yard, established turf",date:"2026-07-18",repeat:"21",end:"2026-08-31",lead:"1",time:"08:00",moved:"",reason:""},
+ use:{date:"",coverage:"",volume:"",amounts:ingredients.map(()=>"")}, saved:false, pending:false, posted:null
+});
+let state = initial();
+const number = value => value === "" ? null : Number(value);
+const unit = i => i === 6 ? "US tbsp" : "US fl oz";
+const fmt = n => Number(n.toFixed(3));
+const dateShift = (day, offset) => {
+ const date = new Date(day + "T00:00:00Z");
+ date.setUTCDate(date.getUTCDate() + offset);
+ return date.toISOString().slice(0,10);
+};
+const proposed = () => ingredients.flatMap(([name,, ,before,item],i) => {
+ const used = number(state.use.amounts[i]);
+ return item && used > 0 ? [{name,before,used,after:fmt(before-used),item}] : [];
+});
+const go = step => { state.step = step; render(); screen.querySelector("input,button,summary")?.focus(); };
+const action = (label,id,primary=false) => '<button type="button" data-act="'+id+'"'+(primary?' class="primary"':'')+'>'+label+'</button>';
+const field = (name,label,type,extra="") => '<label>'+label+'<input name="'+name+'" type="'+type+'" '+extra+'></label>';
+function render() {
+ progress.textContent = ["","1 of 3 · Schedule","2 of 3 · Log usage","3 of 3 · Review inventory","Application saved"][state.step];
+ if (state.step === 1) {
+  screen.innerHTML = '<form><div class="fields">'+field("area","Area","text","required")+field("date","First date","date","required")+
+   '<label>Repeat<select name="repeat"><option value="21">Every 3 weeks</option><option value="">Once</option></select></label>'+
+   field("end","Seasonal end","date")+
+   '<label>Reminder<select name="lead"><option value="1">1 day before</option><option value="">Off</option></select></label>'+
+   field("time","Reminder time · Denver","time")+'</div>'+
+   '<details><summary>Reschedule first occurrence</summary><div class="fields">'+field("moved","New date","date")+field("reason","Reason","text")+'</div></details>'+
+   '<p class="note" data-reminder aria-live="polite"></p><div class="actions"><button class="primary">Save schedule</button></div></form>';
+  fill(state.schedule);
+  screen.querySelector("details").open = Boolean(state.schedule.moved);
+  syncSchedule();
+ }
+ if (state.step === 2) {
+  screen.innerHTML = '<form><p class="muted" data-area></p><div class="fields">'+field("date","Applied on","date","required")+
+   field("coverage","Treated area · sq ft","number",'min="0" step="any" placeholder="Optional"')+
+   field("volume","Finished spray · US gal","number",'min="0" step="any" placeholder="Optional"')+'</div>'+
+   '<table><thead><tr><th scope="col">Ingredient</th><th scope="col">Recipe reference</th><th scope="col" class="amount">Actual</th></tr></thead><tbody>'+
+   ingredients.map(([name,ref],i)=>'<tr><th scope="row">'+name+'</th><td>'+ref+' '+unit(i)+'</td><td><input name="amt'+i+'" aria-label="'+name+', '+unit(i)+'" type="number" min="0" step="0.001"></td></tr>').join("")+
+   '</tbody></table><p class="muted">Blank means unknown. Enter 0 for a skipped ingredient.</p><div class="actions">'+
+   action("Back","schedule")+action("Load example amounts","sample")+'<button class="primary">Save usage and review</button></div></form>';
+  fill({...state.use,...Object.fromEntries(state.use.amounts.map((v,i)=>["amt"+i,v]))});
+  screen.querySelector("[data-area]").textContent = state.schedule.area+" · Scheduled "+(state.schedule.moved || state.schedule.date);
+ }
+ if (state.step === 3) {
+  const rows = proposed();
+  const short = rows.some(row => row.after < 0);
+  const omitted = ingredients.flatMap(([name,,, ,item],i)=>{
+   const used=number(state.use.amounts[i]);
+   if(used===null) return [name+" · amount unknown"];
+   if(used===0) return [name+" · skipped"];
+   return item ? [] : [name+" · recorded, untracked"];
+  });
+  screen.innerHTML = '<p class="muted">Application logged · Stock pending</p>'+
+   (rows.length ? '<table><thead><tr><th scope="col">Tracked item</th><th scope="col">On hand</th><th scope="col">Deduct</th><th scope="col">After</th></tr></thead><tbody>'+
+    rows.map(r=>'<tr><th scope="row">'+r.name+'</th><td>'+r.before+'</td><td>'+r.used+'</td><td>'+r.after+'</td></tr>').join("")+'</tbody></table><p class="muted">Stock quantities in US fl oz</p>' : '<p>No stock deductions for this application.</p>')+
+   (omitted.length ? '<p class="note">'+omitted.join("<br>")+'</p>' : '')+
+   (short?'<p role="alert">One or more deductions exceed sample stock. Edit the usage to continue.</p>':'')+
+   '<div class="actions">'+action("Edit usage","usage")+action("Review later","later")+
+   '<button type="button" class="primary" data-act="confirm" '+(short?'disabled':'')+'>'+(rows.length?'Confirm '+rows.length+' deduction'+(rows.length===1?'':'s'):'Finish review')+'</button></div>';
+ }
+ if(state.step === 4) {
+  screen.innerHTML='<p class="note" role="status">'+(state.pending?'Application saved · Inventory review pending':state.posted.length+' inventory deduction'+(state.posted.length===1?'':'s')+' confirmed')+
+  '</p><div class="actions">'+(state.pending?action("Resume inventory review","review",true):action("Export JSON","export",true))+
+  action("Start over","reset")+'</div><div data-export hidden><label>JSON record<textarea readonly></textarea></label>'+action("Download JSON","download")+'</div>';
+ }
+}
+function fill(values) {
+ const form=screen.querySelector("form");
+ for(const [key,value] of Object.entries(values)) {
+  if(form.elements[key]) form.elements[key].value=value;
+ }
+}
+function syncSchedule() {
+ const form=screen.querySelector("form");
+ const {date,repeat,end,lead,time,moved,reason}=form.elements;
+ end.required=Boolean(repeat.value);
+ end.disabled=!repeat.value;
+ end.min=date.value;
+ time.required=Boolean(lead.value);
+ time.disabled=!lead.value;
+ reason.required=Boolean(moved.value);
+ end.setCustomValidity(repeat.value && end.value && end.value<date.value?"Choose an end date on or after the first date.":"");
+ const day=moved.value||date.value;
+ screen.querySelector("[data-reminder]").textContent = lead.value && day ?
+ "Reminder · "+dateShift(day,-Number(lead.value))+(time.value?" at "+time.value+" Denver time":"") :
+ "Reminder off or date pending";
+}
+function exportRecord() {
+ const s=state.schedule,u=state.use;
+ return JSON.stringify({
+  example:true,
+  occurrence:{id:occurrence,recipeId:recipe,area:s.area,plannedDate:s.date,rescheduledDate:s.moved||null,rescheduleReason:s.moved?s.reason:null,
+   timeZone:"America/Denver",cadenceDays:number(s.repeat),seasonalEnd:s.repeat?s.end:null,reminderLeadDays:number(s.lead),reminderTime:s.lead?s.time:null,status:"completed"},
+  application:{id:application,occurrenceId:occurrence,recipeId:recipe,date:u.date,area:s.area,status:"completed",treatedAreaSqFt:number(u.coverage),finishedSprayVolumeGalUs:number(u.volume),
+   usage:ingredients.map(([name,planned,,,,productId],i)=>({name,productId,planned,actual:number(u.amounts[i]),unit:i===6?"tbsp_us":"fl_oz_us"}))},
+  inventoryTransactions:state.posted
+ },null,2);
+}
+function readUsage(form) {
+ return {date:form.elements.date.value,coverage:form.elements.coverage.value,volume:form.elements.volume.value,
+ amounts:ingredients.map((_,i)=>form.elements["amt"+i].value)};
+}
+screen.addEventListener("input",()=>{
+ if(state.step===1) syncSchedule();
+ if(state.step===2) state.use=readUsage(screen.querySelector("form"));
+});
+screen.addEventListener("submit",event=>{
+ event.preventDefault();
+ const form=event.target;
+ if(state.step===1){
+  const schedule=Object.fromEntries(Object.keys(state.schedule).map(key=>[key,form.elements[key].value.trim()]));
+  if(!schedule.area) {form.elements.area.value="";form.elements.area.reportValidity();return;}
+  state.schedule=schedule;
+  if(!state.saved) state.use.date=schedule.moved||schedule.date;
+  go(2);
+ } else if(state.step===2) {
+  state.use=readUsage(form);
+  state.saved=true;
+  go(3);
+ }
+});
+screen.addEventListener("click",event=>{
+ const button=event.target.closest("[data-act]");
+ if(!button) return;
+ switch(button.dataset.act) {
+  case "schedule": go(1); break;
+  case "usage": go(2); break;
+  case "review": go(3); break;
+  case "sample":
+   state.use.amounts=ingredients.map(row=>String(row[2]));
+   fill(Object.fromEntries(state.use.amounts.map((v,i)=>["amt"+i,v])));
+   break;
+  case "later": state.pending=true; go(4); break;
+  case "confirm": {
+   const rows=proposed();
+   if(rows.some(r=>r.after<0)) return;
+   state.posted ??= rows.map(r=>({id:"example-inv-txn-summer-01-"+r.item.slice(4),inventoryItemId:r.item,applicationId:application,delta:-r.used,unit:"fl_oz_us"}));
+   state.pending=false;
+   go(4);
+   break;
+  }
+  case "export": {
+   const panel=screen.querySelector("[data-export]");
+   panel.hidden=false;
+   const output=panel.querySelector("textarea");
+   output.value=exportRecord();
+   output.focus();
+   output.select();
+   break;
+  }
+  case "download": {
+   const url=URL.createObjectURL(new Blob([exportRecord()],{type:"application/json"}));
+   const link=document.createElement("a");
+   link.href=url;
+   link.download=application+".json";
+   screen.append(link);
+   link.click();
+   link.remove();
+   setTimeout(()=>URL.revokeObjectURL(url),1000);
+   break;
+  }
+  case "reset": state=initial(); go(1); break;
+ }
+});
+render();
+})();
+</script>
+</body>
+</html>

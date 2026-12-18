@@ -1,5 +1,7 @@
 # Lawn Fertilizer Recipes
 
+Templates: see [Data Templates](../../product/data-templates.md) (Recipe). Inventory: [Inventory](../house/inventory.md).
+
 ## Philosophy
 
 The lawn program focuses on:
@@ -12,19 +14,24 @@ The lawn program focuses on:
 
 Products Used:
 
-- Neptune's Harvest Fish Fertilizer
-- Neptune's Harvest Kelp
-- Neptune's Harvest Humic Acid 12%
-- Liquid Iron
+- Neptune's Harvest Fish Fertilizer (`inv-fish-fertilizer`)
+- Neptune's Harvest Kelp (`inv-seaweed`)
+- Neptune's Harvest Humic Acid 12% (`inv-humic`)
+- Liquid Iron (`inv-liquid-iron`)
 - Unsulfured Molasses
-- Yucca Extract
-- Liquid Aeration
+- Yucca Extract (`inv-yucca`)
+- Liquid Aeration (`inv-liquid-aeration`)
 
 ---
 
 ## Spring Blend
 
-Apply every 3 weeks.
+| Property | Value |
+|----------|-------|
+| Id | recipe-lawn-spring-blend |
+| Mix Basis | Per 1 gallon concentrate |
+| Cadence | Every 3 weeks |
+| Season | Spring (and cool fall as noted in annual program) |
 
 Per 1 Gallon Concentrate:
 
@@ -47,7 +54,12 @@ Purpose:
 
 ## Summer Blend
 
-Apply every 3 weeks.
+| Property | Value |
+|----------|-------|
+| Id | recipe-lawn-summer-blend |
+| Mix Basis | Per 1 gallon concentrate |
+| Cadence | Every 3 weeks (or 3–4 weeks in peak heat) |
+| Season | Summer |
 
 Per 1 Gallon Concentrate:
 
@@ -77,7 +89,12 @@ Notes:
 
 ## Seedling Blend
 
-Use after germination.
+| Property | Value |
+|----------|-------|
+| Id | recipe-lawn-seedling-blend |
+| Mix Basis | Per 1 gallon concentrate |
+| Cadence | After germination as needed |
+| Season | Establishment windows |
 
 Per 1 Gallon Concentrate:
 
@@ -100,4 +117,4 @@ Purpose:
 - Avoid application during extreme heat (>90°F) unless irrigation is available.
 - Shake concentrate well before use.
 - Store concentrates out of direct sunlight.
-- Clean sprayer thoroughly after each use.
+- Clean sprayer thoroughly after each use (`equip-petratools-backpack-4gal`).

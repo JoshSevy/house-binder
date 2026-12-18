@@ -28,11 +28,15 @@ documented here.
 ## Domain Map
 
 - [PropertyOps Context Map](context-map.md)
+- [Property](property.md)
+- [Maintenance](maintenance.md)
+- [Scheduling and Notifications](scheduling.md)
 - [Products Domain](products/README.md)
 - Shared concepts:
   - [Documents](shared/documents.md)
   - [Units of Measure](shared/units-of-measure.md)
   - [Vendors](shared/vendors.md)
+- Glossary: [Domain Model](../../domain-model.md)
 
 ## Architecture Workflow
 

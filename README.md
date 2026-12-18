@@ -50,6 +50,12 @@ npm run lint
 
 ## Product Roadmap
 
-1. Website: establish the binder structure, navigation, search, and durable content model.
-2. Shared data model: define records for assets, projects, tasks, logs, vendors, products, and reminders.
-3. Native apps: build iOS and Android experiences around the proven website workflows.
+1. Website / binder: structure, navigation, search, and durable content model (templates + Ids) — **V0 in progress in this repo**.
+2. Shared data model: domain records for assets, projects, tasks, logs, vendors, products, and reminders — **documented under `docs/product/`**.
+3. Applications: web, native iOS/Android, and other clients as adapters over the same domain — **after V0 exit criteria**; frameworks intentionally undecided.
+
+See [docs/product/roadmap.md](docs/product/roadmap.md) and [docs/product/architecture/content-platform.md](docs/product/architecture/content-platform.md).
+
+## Contributing
+
+See the [Binder Build Plan](docs/product/binder-build-plan.md) for current priorities and the [contribution guide](CONTRIBUTING.md) for issue templates, pull requests, and local checks.

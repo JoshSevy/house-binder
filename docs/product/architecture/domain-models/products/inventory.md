@@ -51,6 +51,7 @@ classDiagram
         +Quantity quantity
         +datetime occurredAt
         +string reason
+        +optional sourceApplicationId
         +ConfidenceLevel confidence
     }
 
@@ -98,6 +99,14 @@ classDiagram
 - Corrections append an adjustment or compensating transaction rather than
   rewriting accepted history.
 
+## Confirming Application Deductions
+
+- Propose stock movements from positive actual usage mapped to tracked items. Group multiple lines for the same item in compatible units.
+- Show current stock, proposed usage, and projected stock. Skipped, unknown, and untracked ingredients stay visible in application history.
+- For this workflow, confirm eligible deductions as a batch. Recheck stock and the application revision before posting. If either changed, refresh the review and request confirmation again. Resolve insufficient stock with a count adjustment or corrected usage.
+- A retry with the same application and inventory item IDs returns the original postings. After confirmation, edits use linked corrections.
+- Exports read accepted transactions and leave stock unchanged.
+
 ## Inventory Lifecycle
 
 ```mermaid
@@ -144,6 +153,10 @@ history remains the authoritative record.
 - When may high-confidence inferred usage be accepted without explicit user
   confirmation?
 - How should concurrent offline adjustments be reconciled?
+
+## Related Workflow
+
+- [Fertilizer Application Forms](../../../fertilizer-application-forms.md)
 
 ## Related Documents
 

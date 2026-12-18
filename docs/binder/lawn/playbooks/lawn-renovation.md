@@ -10,9 +10,14 @@ Restore turf density, improve drought tolerance, reduce weed pressure, and estab
 
 ## Primary Renovation Window
 
-Late summer through early fall.
+For cool-season turf on Colorado's Front Range, plan for mid-August through mid-September. Adjust for local conditions and allow time for establishment before frost. [Colorado State University Extension](https://extension.colostate.edu/resource/renovating-the-home-lawn/)
 
-Colorado's cooler temperatures and warm soil provide the best conditions for establishing cool-season grasses.
+## Choose whether to seed or treat
+
+1. Confirm that establishment watering is allowed and available before committing to seed. If needed, obtain written approval first. Defer seeding if you cannot water during establishment. [Watering Guide](../watering.md#provider-rules)
+2. Work backward from the last practical seeding date for each area. Check the container label for every product already applied or planned there. Count each required reseeding interval from that product's last application and use the latest eligible date.
+3. If another treatment would push seeding out of the window, **prioritize seed** in bare or thin areas where weeds are manageable. Skip the conflicting treatment in those areas and reassess after the new turf meets the label's establishment requirements.
+4. If weed control is the priority, **treat established turf as needed and defer seeding** until the label wait has elapsed and conditions allow establishment. If both can fit, treat first, observe the required wait, then seed. Track each area separately.
 
 ---
 
@@ -50,14 +55,14 @@ Colorado's cooler temperatures and warm soil provide the best conditions for est
 
 ### Weed Control
 
-- SpeedZone
-- Mesotrione (during seeding)
+- A labeled broadleaf herbicide for established turf, if needed
+- Mesotrione only if the exact product label permits use at seeding with the seed blend
 
 ### Equipment
 
-- Backpack sprayer
+- [Backpack sprayer](../../house/equipment.md#petratools-4-gallon-battery-backpack-sprayer) for its documented uses
 - Core aerator
-- Broadcast spreader
+- [Lawn spreader](../../house/equipment.md#lawn-spreader)
 - Lawn roller (optional)
 - Rake
 - Hose
@@ -66,29 +71,11 @@ Colorado's cooler temperatures and warm soil provide the best conditions for est
 
 # Phase 1 - Weed Control
 
-## Application 1
+## Treat and reassess
 
-- Broadcast SpeedZone
-- Record weather
-- Photograph results
-
----
-
-## Evaluation
-
-Wait 2–3 weeks.
-
-Questions:
-
-- Did creeping Charlie decline?
-- Did clover decline?
-- Are additional applications needed?
-
----
-
-## Application 2 (If Needed)
-
-Repeat according to label directions.
+- Spot-treat listed weeds in established turf when practical. Record the product, treatment date, area, and weather.
+- Reassess weed pressure before deciding whether a repeat treatment is warranted. Check the [exact product label](../weed-control.md#product-labels-and-timing) for the minimum repeat interval, application limits, and reseeding wait.
+- Before any repeat, recalculate the earliest seeding date from the new last application. Skip the repeat if seeding takes priority and the revised date falls outside the window.
 
 ---
 
@@ -118,7 +105,7 @@ Avoid burying seed too deeply.
 
 ## Mesotrione
 
-Apply at seeding to reduce weed competition during establishment.
+This step is optional. Use mesotrione at seeding only if the exact label allows that use for the site and all relevant species in the seed blend. Check separate label restrictions before any application after emergence. [Product labels and timing](../weed-control.md#product-labels-and-timing)
 
 ---
 
@@ -147,7 +134,7 @@ Continue:
 
 # Phase 4 - First Mowing
 
-- Mow high
+- Mow high with the [lawn mower](../../house/equipment.md#lawn-mower)
 - Sharp blade
 - Avoid removing more than one-third of the blade
 
@@ -157,7 +144,7 @@ Continue:
 
 ## Pre-Emergent
 
-Apply Prodiamine in areas that are **not** being newly seeded.
+Reserve prodiamine for eligible established turf. Keep it out of planned seed areas when its reseeding interval would overlap, and check the label before applying it to recent seedlings. [Product labels and timing](../weed-control.md#product-labels-and-timing)
 
 ---
 

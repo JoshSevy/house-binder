@@ -6,9 +6,16 @@ Focus on root health and soil quality.
 
 Avoid excessive nitrogen.
 
+Related: [Drainage](drainage.md), [Retaining Wall](retaining-wall.md), [Seasonal Calendar](../../seasonal-calendar.md).
+
 ---
 
 ## Shrub Biostimulant Recipe
+
+| Property | Value |
+|----------|-------|
+| Id | recipe-shrub-biostimulant |
+| Mix Basis | Per 1 gallon |
 
 Per 1 Gallon:
 
@@ -34,6 +41,8 @@ Benefits:
 - Weed suppression
 - Soil improvement
 
+Keep mulch pulled back from trunks and stems. Do not pile mulch against the shed or wall where it can trap moisture ([Drainage](drainage.md)).
+
 ---
 
 ## Watering
@@ -42,10 +51,13 @@ Water deeply and infrequently.
 
 Encourage deep root development.
 
+When drip zones exist, document them on the [Zone Map](../irrigation/zone-map.md).
+
 ---
 
 ## Future Projects
 
-- Retaining wall plantings
+- Retaining wall plantings — after [Retaining Wall](retaining-wall.md) replacement
 - Shade-tolerant shrubs
 - Pollinator-friendly landscaping
+- Garden bed expansion ([Project Backlog](../../projects/backlog.md))
