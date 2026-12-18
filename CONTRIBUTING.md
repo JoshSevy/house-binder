@@ -15,18 +15,20 @@ For example, append `?template=binder-content.md` to a compare URL that has no q
 
 ## Preview and verify
 
-Install the dependencies in your Python environment and start the local site.
+Run setup once from the repository root, then start the local site. See the [README](README.md#website) for prerequisites.
 
 ```sh
-python3 -m pip install -r requirements.txt
-python3 -m mkdocs serve
+npm run setup
+npm run serve
 ```
+
+If the default port is busy, run `npm run serve -- --dev-addr 127.0.0.1:8765`.
 
 Before opening a PR, run the relevant checks and record the results in the PR body.
 
 ```sh
 npm run lint
-python3 -m mkdocs build --strict
+npm run build -- --strict
 ```
 
 For content changes, open the affected pages and check their links. For prototypes, walk through the changed interactions and verify outputs with sample data. Follow the [Data Templates](docs/product/data-templates.md) for durable records. Keep addresses, access details, serial numbers, and private receipts out of content intended for publication.

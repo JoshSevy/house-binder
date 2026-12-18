@@ -1,8 +1,9 @@
 {
   "private": true,
   "scripts": {
-    "serve": "mkdocs serve",
-    "build": "mkdocs build",
+    "setup": "node scripts/mkdocs.mjs setup",
+    "serve": "node scripts/mkdocs.mjs serve",
+    "build": "node scripts/mkdocs.mjs build",
     "lint": "./scripts/lint-markdown.sh",
     "lint:fix": "npx markdownlint-cli2 --fix \"docs/**/*.md\" \"*.md\""
   }

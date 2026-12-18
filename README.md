@@ -24,21 +24,16 @@ This repository serves as a central source of truth for:
 
 Published via GitHub Pages using MkDocs.
 
-For local development:
+Install Node.js with npm and Python 3 with pip and venv. Then run these commands from the repository root.
 
 ```sh
-mkdocs serve
-```
-
-Then open the local URL printed by MkDocs.
-
-Convenience commands:
-
-```sh
+npm run setup
 npm run serve
-npm run build
-npm run lint
 ```
+
+Setup installs the documentation dependencies into `.venv`. Run it on a fresh checkout or after `requirements.txt` changes. The npm commands use the local environment directly.
+
+Open the local URL printed by MkDocs. See the [contribution guide](CONTRIBUTING.md#preview-and-verify) for build and lint checks.
 
 ## Major Sections
 
